@@ -1,0 +1,14 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+html, body {
+  height: 100%;
+  background-color: #242424;
+  display: flex;
+  justify-content: center;
+  padding: 25px;
+} 
